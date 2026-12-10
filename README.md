@@ -1,6 +1,6 @@
 # BazzFuss Ultra
 
-A modded Bazz Fuss circuit: two transistor stages with a switchable feedback loop (REGEN) from the second stage back to the first.
+A modded Bazz Fuss circuit: two transistor stages with a switchable oscillation feedback loop.
 
 There are two versions:
 
