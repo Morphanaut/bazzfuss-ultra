@@ -1,21 +1,21 @@
 # BazzFuss Ultra
 
-A modded Bazz Fuss circuit: a simple fuzz that can also howl on its own.
-
-The idea: two Bazz Fuss style transistor stages in a row, plus a feedback loop called REGEN that sends the fuzzed signal back to the input. REGEN off: a regular fuzz. REGEN on: feedback, squeals and drones, even with nothing plugged in.
+A modded Bazz Fuss circuit: two transistor stages with a switchable feedback loop (REGEN) from the second stage back to the first.
 
 There are two versions:
 
-- **Basic** — the fuzz and the feedback loop. Start here.
-- **LFO** — the same, plus an LFO that makes the feedback rise and fall by itself.
-
-## How to use this repository
-
-1. Pick a version and open its schematic: [Basic](preview/Basic.png) or [LFO](preview/LFO.png).
-2. Get the parts: [BOM_Basic.pdf](BOM_Basic.pdf) or [BOM_LFO.pdf](BOM_LFO.pdf).
-3. Build it on a breadboard or stripboard, or draw your own PCB: the editable schematics are in [kicad/](kicad) (KiCad 10).
+- **Basic** — fuzz and feedback loop, emitter-follower output.
+- **LFO** — adds an LFO that modulates the feedback loop through a vactrol, with an op-amp output.
 
 Power: 9 V DC, centre negative.
+
+## Contents
+
+| Path | What |
+|---|---|
+| `BOM_Basic.pdf`, `BOM_LFO.pdf` | Parts lists |
+| `preview/` | Schematic images |
+| `kicad/` | KiCad 10 schematics |
 
 ## Controls
 
