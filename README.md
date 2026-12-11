@@ -32,6 +32,7 @@ Power: 9 V DC, centre negative.
 | RANGE (switch) | Pitch of the feedback: low / high / mid |
 | TIME, DEPTH (LFO only) | LFO speed (clockwise is slower) and strength |
 | WAVE, MOD (switches, LFO only) | Square / smooth wave, LFO on / off |
+| CV IN (3.5 mm jack, LFO only) | External control voltage to DEPTH; with no plug, DEPTH gets the LFO |
 
 ## Basic
 
