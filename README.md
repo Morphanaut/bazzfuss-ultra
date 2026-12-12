@@ -5,7 +5,7 @@ A modded Bazz Fuss circuit: two transistor stages with a switchable oscillation 
 There are two versions:
 
 - **Basic** — fuzz and feedback loop, emitter-follower output.
-- **LFO** — adds an LFO that modulates the feedback loop through a vactrol, with an op-amp output stage. Two red LEDs in its feedback path limit the swing and soften the clipping.
+- **LFO** — adds an LFO that modulates the feedback loop through a vactrol, with an op-amp output stage. With MOD on, the vactrol is placed across REGEN and R6: the LFO raises the feedback pitch above the REGEN setting and brings it back. Two red LEDs in its feedback path limit the swing and soften the clipping.
 
 Power: 9 V DC, centre negative.
 
